@@ -1,0 +1,24 @@
+**Wkaźniki i pamięć: Architektura pamięci RAM i adresowanie komórek**
+
+Pamięć operacyjną (RAM) najprościej wyobrazić sobie jako gigantyczny Paczkomat (lub wielki hotel z milionami skrytek). Każda pojedyncza skrytka ma pojemność dokładnie 1 bajta (8 bitów) i posiada swój własny, unikalny numer – czyli adres pamięci.
+
+Kiedy w programie C++ tworzysz zmienną, np. int wiek = 18;, system operacyjny szuka wolnych skrytek w RAM-ie, rezerwuje ich odpowiednią liczbę (dla typu int są to zazwyczaj 4 bajty, czyli 4 sąsiadujące ze sobą skrytki), zapisuje w nich wartość 18 i zapamiętuje adres pierwszej z nich.
+
+Dzięki temu, że w kodzie używasz nazwy wiek, nie musisz pamiętać fizycznego numeru skrytki. Dla procesora jednak nazwa wiek nie istnieje – on zawsze posługuje się wyłącznie adresem.
+
+**Trzy cechy każdej zmiennej w pamięci**
+* Wartość – to, co fizycznie siedzi w środku (np. 18).
+* Rozmiar – ile kolejnych bajtów (skrytek) zajmuje w pamięci. Zależy od typu danych (można go sprawdzić operatorem sizeof()):
+  
+  - char / bool – 1 bajt
+  - int / float – zazwyczaj 4 bajty
+  - double – 8 bajtów
+* Adres – dokładna lokalizacja w pamięci RAM, zapisywana w systemie szesnastkowym (heksadecymalnym), dlatego zawsze zaczyna się od prefiksu 0x (np. 0x7ffee4b2a8ac).
+
+Aby zapytać komputer nie o zawartość zmiennej, ale o jej adres w pamięci, używamy operatora pobrania adresu & postawionego bezpośrednio przed nazwą zmiennej.
+
+Ważne rozróżnienie: Znak & w C++ pełni dwie różne role w zależności od miejsca użycia:
+- Przy typie zmiennej (np. int& x) tworzy referencję (alias).
+- Przed nazwą istniejącej zmiennej (np. &wiek) oznacza „podaj mi adres tej zmiennej w pamięci RAM”.
+
+Przykład do uruchomienia: weryfikacja_adresu_zmiennych.cpp
