@@ -21,4 +21,26 @@ Ważne rozróżnienie: Znak & w C++ pełni dwie różne role w zależności od m
 - Przy typie zmiennej (np. int& x) tworzy referencję (alias).
 - Przed nazwą istniejącej zmiennej (np. &wiek) oznacza „podaj mi adres tej zmiennej w pamięci RAM”.
 
-Przykład do uruchomienia: weryfikacja_adresu_zmiennych.cpp
+**Przykład do uruchomienia: weryfikacja_adresu_zmiennych.cpp**
+
+
+
+
+**Wskaźniki i pamięć: Operator adresu (&) oraz operator wyłuskania (*)**
+
+Aby sprawnie poruszać się po pamięci RAM, język C++ daje nam dwa współpracujące ze sobą operatory. Jeśli wrócimy do porównania pamięci RAM do wielkiego Paczkomatu, to te dwa znaki są jak numer skrytki i klucz do jej otwarcia.
+
+- Operator adresu (&) – „Gdzie to leży?”
+Postawiony przed nazwą zwykłej zmiennej (np. &liczba) zwraca jej dokładny adres w pamięci RAM. Dzięki niemu możemy zapisać ten adres we wskaźniku.
+
+- Operator wyłuskania / dereferencji (*) – „Co jest w środku?”
+Postawiony przed nazwą wskaźnika (np. *wskaznik) każe komputerowi: „idź pod zapisany adres, otwórz skrytkę i pokaż (lub zmień) to, co tam leży”.
+
+**Uwaga na podwójną rolę gwiazdki (*):**
+Początkujący często mylą dwa różne zastosowania tego samego znaku:
+
+- Przy tworzeniu zmiennej (int* wsk;) gwiazdka jest częścią typu – mówi kompilatorowi: „tworzę wskaźnik, który będzie przechowywał adres liczby typu int”.
+
+- W dalszej części kodu (*wsk = 50;) gwiazdka to operator wyłuskania – oznacza: „wejdź pod adres zapisany w wsk i wpisz tam nową wartość”.
+
+**Przykład do uruchomienia: operator_adres_oraz_operator_wyluskania.cpp**
