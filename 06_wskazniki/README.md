@@ -52,4 +52,5 @@ Gdy wskaźnik przechowuje już adres konkretnej zmiennej, możemy za pomocą ope
 
 Co ważne, w przeciwieństwie do referencji (&), jeden wskaźnik można w trakcie działania programu „przepiąć” na inną zmienną. Działa to jak pilot uniwersalny – najpierw sterujesz nim telewizorem w salonie, a chwilę później przełączasz go na ekran w kuchni.
 
+**Przykład: 1wskaznik_modyfikacja_2_rozne_zmienne.cpp**
 <img width="791" height="500" alt="image" src="https://github.com/user-attachments/assets/6a01a472-b43b-404e-9681-4cfb5c3a73dd" />
