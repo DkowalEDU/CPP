@@ -53,4 +53,10 @@ Gdy wskaźnik przechowuje już adres konkretnej zmiennej, możemy za pomocą ope
 Co ważne, w przeciwieństwie do referencji (&), jeden wskaźnik można w trakcie działania programu „przepiąć” na inną zmienną. Działa to jak pilot uniwersalny – najpierw sterujesz nim telewizorem w salonie, a chwilę później przełączasz go na ekran w kuchni.
 
 **Przykład: 1wskaznik_modyfikacja_2_rozne_zmienne.cpp**
+
 <img width="791" height="500" alt="image" src="https://github.com/user-attachments/assets/6a01a472-b43b-404e-9681-4cfb5c3a73dd" />
+
+
+**Zmiana wartości zmiennej przez funkcję ze wskaźnikiem**
+- Wskaźniki pozwalają funkcjom modyfikować oryginalne zmienne z main(). W sygnaturze funkcji przyjmujemy adres (int*), a podczas wywołania wysyłamy go operatorem &.
+<img width="922" height="550" alt="image" src="https://github.com/user-attachments/assets/74bf80ae-b838-4b0b-b9c4-27e2e25e1af7" />
