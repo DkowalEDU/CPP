@@ -59,4 +59,6 @@ Co ważne, w przeciwieństwie do referencji (&), jeden wskaźnik można w trakci
 
 **Zmiana wartości zmiennej przez funkcję ze wskaźnikiem**
 - Wskaźniki pozwalają funkcjom modyfikować oryginalne zmienne z main(). W sygnaturze funkcji przyjmujemy adres (int*), a podczas wywołania wysyłamy go operatorem &.
+
+  **Przykład: zmiana_war_zmiennej_przez_funkcje_ze_wskaznikiem.cpp**
 <img width="922" height="550" alt="image" src="https://github.com/user-attachments/assets/74bf80ae-b838-4b0b-b9c4-27e2e25e1af7" />
