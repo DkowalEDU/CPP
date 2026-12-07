@@ -44,3 +44,12 @@ Początkujący często mylą dwa różne zastosowania tego samego znaku:
 - W dalszej części kodu (*wsk = 50;) gwiazdka to operator wyłuskania – oznacza: „wejdź pod adres zapisany w wsk i wpisz tam nową wartość”.
 
 **Przykład do uruchomienia: operator_adres_oraz_operator_wyluskania.cpp**
+
+
+**Zmiana wartości zmiennych bezpośrednio w pamięci**
+
+Gdy wskaźnik przechowuje już adres konkretnej zmiennej, możemy za pomocą operatora wyłuskania (*) wykonywać na niej dokładnie takie same operacje, jak na zwykłej zmiennej: przypisywać nowe wartości, dodawać, odejmować czy inkrementować. Zmiana odbywa się bezpośrednio w komórce pamięci RAM, w której leży oryginał.
+
+Co ważne, w przeciwieństwie do referencji (&), jeden wskaźnik można w trakcie działania programu „przepiąć” na inną zmienną. Działa to jak pilot uniwersalny – najpierw sterujesz nim telewizorem w salonie, a chwilę później przełączasz go na ekran w kuchni.
+
+<img width="791" height="500" alt="image" src="https://github.com/user-attachments/assets/6a01a472-b43b-404e-9681-4cfb5c3a73dd" />
